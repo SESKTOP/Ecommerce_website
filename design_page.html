@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickMart</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial,sans-serif;
+            background: linear-gradient(35deg, #00f2fe, #43e97b);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo img{
+            height: 40px;
+            width:160px ;
+        }
+        .displaybox{
+            background: white;
+            border-radius: 15px;
+            width: 500px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        .displaybox h1{
+            color: #333;
+            margin-top: 0px;
+            margin-bottom: 5px;
+        }
+        .displaybox p{
+            color: #777;
+            margin-top: 0;
+            font-size: small;
+            margin-bottom: 50px;
+        }
+        .buttons{
+            display: grid;
+            grid-template-columns: auto auto;
+            gap: 2px;
+        }
+        .btn{
+            outline: none;
+            width: 100%;
+            padding: 9px;
+            color: white;
+            background-color: #0f766e;
+            text-decoration: none;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .btn:hover{
+            background-color: #159e92;
+        }
+    </style>
+</head>
+<body>
+    <div class="displaybox">
+        <div class="logo"><img src="Quick_mart_logo.png" alt="logo"></div>
+        <h1>QuickMart  e-commerce</h1>
+        <p>The faster way to shop</p>
+
+        <div class="buttons">
+            <a href="Register_page.jsp"> <button class="btn">Signup</button> </a>
+            <a href="Login_page.jsp"><button class="btn">Login</button></a>
+        </div>
+    </div>
+</body>
+</html>
